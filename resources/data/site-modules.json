@@ -709,6 +709,21 @@
    "groupOrder": 6
   },
   {
+   "id": "idea_scale",
+   "title": "مقياس تقييم الأفكار",
+   "subtitle": "قيّم أفكارك ومشاريعك بخمسة معايير موزونة",
+   "href": "https://projectsbank.shahlaa.pro/tools/idea-scale/",
+   "type": "external",
+   "target": "https://projectsbank.shahlaa.pro/tools/idea-scale/",
+   "iconKey": null,
+   "iconUrl": "/assets/tools/idea-scale.svg",
+   "isInternal": false,
+   "subCategories": [],
+   "description": "أداة مجانية لتقييم الأفكار بخمسة معايير موزونة ومعامل ثقة، تنتهي بقرار: ننطلق الآن، أو نضيفها تباعًا، أو نؤجّلها",
+   "group": "interactive",
+   "groupOrder": 7
+  },
+  {
    "id": "currency",
    "title": "محوّل الليرة",
    "subtitle": "تحويل الليرة السورية الجديدة والقديمة وحاسبة الفئات",
